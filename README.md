@@ -7,10 +7,9 @@
    - 服务端只转发密文 envelope，不保存明文内容
 2. **LiveKit 音视频**
    - 音频、摄像头视频统一走 LiveKit
-   - 不再混用第二套视频系统
    - 前端直接在聊天页里显示音视频状态与视频画面
 
-> 简单说：这是一个“加密聊天 + LiveKit 音视频”的一体化网页项目，可以部署到一台全新的服务器上，并通过一条安装命令完成环境搭建与上线。
+> 简单说：这是一个“加密聊天 + LiveKit 音视频”的一体化网页项目，可以直接部署到一台全新的服务器上，并通过一条安装命令完成环境搭建与上线。
 
 ---
 
@@ -57,7 +56,7 @@ Relay 只会看到：
 
 ---
 
-## 全新机器从零部署（中文版）
+## 全新机器从零部署
 
 如果你拿到的是一台 **全新的 Ubuntu / Debian 服务器**，什么都没装、没有 Node、没有 Docker、没有 Caddy、没有网页环境，也可以直接部署。
 
@@ -75,31 +74,12 @@ Relay 只会看到：
 - `secure.example.com`
 - `room.your-domain.com`
 
-不一定非要用 `tw.saviora.space`。
-
 ---
 
 ### 1. 把项目代码放到服务器上
 
-如果仓库已经在 GitHub：
-
 ```bash
-git clone <你的仓库地址>
-cd e2ee-livekit-chat-release
-```
-
-如果还没放 GitHub，也可以先本地打包再上传。
-
-本地打包：
-
-```bash
-tar -czf e2ee-livekit-chat-release.tar.gz e2ee-livekit-chat-release
-```
-
-服务器解压：
-
-```bash
-tar -xzf e2ee-livekit-chat-release.tar.gz
+git clone https://github.com/Andy-MRX/E2EE-Chat-Room.git
 cd e2ee-livekit-chat-release
 ```
 
@@ -116,7 +96,7 @@ curl -4 ifconfig.me
 假设返回：
 
 ```text
-104.199.242.73
+xx.xx.xx.xx
 ```
 
 ---
@@ -126,7 +106,7 @@ curl -4 ifconfig.me
 直接运行：
 
 ```bash
-sudo DOMAIN=chat.example.com PUBLIC_IP=104.199.242.73 bash deploy/install.sh
+sudo DOMAIN=chat.example.com PUBLIC_IP=xx.xx.xx.xx bash deploy/install.sh
 ```
 
 把上面的：
@@ -254,7 +234,7 @@ dig +short your-domain.com
 ## 最短部署命令（可直接复制）
 
 ```bash
-git clone <repo>
+git clone https://github.com/Andy-MRX/E2EE-Chat-Room.git
 cd e2ee-livekit-chat-release
 sudo DOMAIN=your-domain.com PUBLIC_IP=$(curl -4 -fsS ifconfig.me) bash deploy/install.sh
 ```
