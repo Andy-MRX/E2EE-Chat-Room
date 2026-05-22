@@ -1,0 +1,18 @@
+{
+  "name": "e2ee-chat-site",
+  "version": "1.0.0",
+  "description": "This is a deployable, no-build static web app for browser-based end-to-end encrypted room chat. It is intended to live under `/chat` on a normal website, for example `https://tw.saviora.space/chat/`.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "livekit-client": "^2.19.0",
+    "livekit-server-sdk": "^2.15.3",
+    "playwright": "^1.60.0",
+    "ws": "^8.20.1"
+  }
+}

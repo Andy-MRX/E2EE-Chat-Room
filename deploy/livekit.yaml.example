@@ -1,0 +1,12 @@
+port: 7880
+bind_addresses:
+  - 127.0.0.1
+keys:
+  lkdevkey: replace-with-at-least-32-chars-secret
+rtc:
+  tcp_port: 7882
+  port_range_start: 7881
+  port_range_end: 7881
+  use_external_ip: true
+logging:
+  level: info
