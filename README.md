@@ -80,7 +80,7 @@ Relay 只会看到：
 
 ```bash
 git clone https://github.com/Andy-MRX/E2EE-Chat-Room.git
-cd e2ee-livekit-chat-release
+cd E2EE-Chat-Room
 ```
 
 ---
@@ -235,7 +235,7 @@ dig +short your-domain.com
 
 ```bash
 git clone https://github.com/Andy-MRX/E2EE-Chat-Room.git
-cd e2ee-livekit-chat-release
+cd E2EE-Chat-Room
 sudo DOMAIN=your-domain.com PUBLIC_IP=$(curl -4 -fsS ifconfig.me) bash deploy/install.sh
 ```
 
@@ -333,35 +333,3 @@ node livekit-token-server.js
 
 ---
 
-## 当前已移除的旧方案
-
-以下逻辑不再是当前推荐方案的一部分：
-
-- MiroTalk 前端视频入口
-- `SimplePeer`
-- relay websocket 上的 `voice-presence`
-- relay websocket 上的 `voice-signal`
-- TURN 固定账号 `chatturn/chatturnpass`
-- 自写 voice SDP / ICE 协商逻辑
-
-如果目录里还有一些旧文件，那只是历史过渡残留，不属于现在推荐部署的主线。
-
----
-
-## 当前验证状态
-
-### 已验证
-- `app.js` 语法通过
-- `livekit-token-server.js` 语法通过
-- `relay-server.js` 语法通过
-- `deploy/install.sh` shell 语法通过
-- 文本/附件 E2EE 主路径保留
-- Token server 可返回 LiveKit token
-
-### 尚未 100% 实机验证
-- 真正的浏览器到浏览器麦克风互通
-- 真正的浏览器到浏览器摄像头视频互通
-- 生产域名上的 LiveKit RTC 实流连通
-- NAT / firewall 条件下的公网 UDP RTC 连通性
-
-这些需要在真实部署后，用两台浏览器 / 两台设备进同房间做最终测试。
