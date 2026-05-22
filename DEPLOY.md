@@ -40,7 +40,7 @@
 在项目目录运行：
 
 ```bash
-cd e2ee-chat-site
+cd E2EE-Chat-Room
 sudo DOMAIN=your-domain.com PUBLIC_IP=YOUR_SERVER_PUBLIC_IP bash deploy/install.sh
 ```
 
@@ -55,7 +55,7 @@ sudo DOMAIN=tw.saviora.space PUBLIC_IP=104.199.242.73 bash deploy/install.sh
 ## 可选环境变量
 
 ```bash
-SITE_ROOT=/var/www/e2ee-chat-site
+SITE_ROOT=/var/www/E2EE-Chat-Room
 CHAT_PATH=/chat
 RELAY_PORT=8789
 TOKEN_PORT=8790
